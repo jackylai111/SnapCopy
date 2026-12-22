@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to SnapCopy</title>
+    <link rel="stylesheet" href="welcome.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div class="brand">
+          <img src="icons/icon-48.png" alt="SnapCopy" width="32" height="32" />
+          <div>
+            <div class="brand-row">
+              <h1 class="title">SnapCopy</h1>
+              <span id="version-tag" class="version-tag">v1.0.2</span>
+            </div>
+            <p class="subtitle">Copy text from any restricted webpage or screenshot — 100% local.</p>
+          </div>
+        </div>
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          class="theme-toggle-btn"
+          aria-label="Toggle light/dark mode"
+          title="Toggle light/dark mode"
+          aria-pressed="false"
+        >
+          <svg class="theme-icon icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </header>
+
+      <div class="pin-tip">
+        <span class="tip-badge">Tip</span>
+        <span>Click the puzzle-piece icon in your browser toolbar and <strong>pin SnapCopy</strong> for one-click access.</span>
+      </div>
+
+      <section class="cards" aria-label="Core workflows">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+            </svg>
+          </div>
+          <h2>1. Unlock Restricted Sites</h2>
+          <p>Switch between <strong>Standard</strong> and <strong>Force</strong> mode in the popup, or toggle <strong>Always enable</strong> to auto-unlock sites you visit often.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 3a2 2 0 0 0-2 2"></path>
+              <path d="M19 3a2 2 0 0 1 2 2"></path>
+              <path d="M21 19a2 2 0 0 1-2 2"></path>
+              <path d="M5 21a2 2 0 0 1-2-2"></path>
+              <path d="M9 3h1"></path>
+              <path d="M9 21h1"></path>
+              <path d="M14 3h1"></path>
+              <path d="M14 21h1"></path>
+              <rect x="7" y="8" width="10" height="8" rx="1.5"></rect>
+              <circle cx="12" cy="12" r="1.8"></circle>
+            </svg>
+          </div>
+          <h2>2. Pick Element to Copy or Capture</h2>
+          <p>Click any element on a page to copy its text directly, or <strong>Pick element to capture</strong> to crop &amp; OCR it instantly. Use <strong>↑ / ↓</strong> to step parent/child.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+              <line x1="7" y1="9" x2="17" y2="9"></line>
+              <line x1="7" y1="13" x2="13" y2="13"></line>
+              <line x1="7" y1="17" x2="11" y2="17"></line>
+            </svg>
+          </div>
+          <h2>3. Right-Click <code>SnapCopy ▸</code> Menu</h2>
+          <p>Right-click anywhere on a webpage for quick access to unlock modes, element pickers, <strong>Region OCR</strong>, <strong>Visible Shot</strong>, and <strong>Full Page</strong> capture.</p>
+        </article>
+      </section>
+
+      <div class="privacy-note">
+        <strong>Private &amp; Local:</strong> Zero tracking, zero telemetry. OCR runs locally in your browser — language models download once (~8–17 MB) on first OCR use and stay cached offline.
+      </div>
+
+      <footer class="actions">
+        <button id="open-ocr-viewer-btn" type="button" class="btn btn-primary">Open OCR Viewer</button>
+        <button id="close-btn" type="button" class="btn btn-secondary">Close</button>
+      </footer>
+    </main>
+    <script src="welcome.js"></script>
+  </body>
+</html>

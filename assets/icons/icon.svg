@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="52%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+    <radialGradient id="sheen" cx="22%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#071830" flood-opacity="0.30" />
+    </filter>
+  </defs>
+
+  <!-- Full-bleed squircle base -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" />
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#sheen)" />
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" />
+
+  <!-- Viewfinder corner brackets -->
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)">
+    <path d="M 29 49 L 29 37 A 8 8 0 0 1 37 29 L 49 29" />
+    <path d="M 79 29 L 91 29 A 8 8 0 0 1 99 37 L 99 49" />
+    <path d="M 99 79 L 99 91 A 8 8 0 0 1 91 99 L 79 99" />
+    <path d="M 49 99 L 37 99 A 8 8 0 0 1 29 91 L 29 79" />
+  </g>
+
+  <!-- Live Text selection highlight pill -->
+  <rect x="36" y="40" width="56" height="20" rx="6" fill="#38bdf8" fill-opacity="0.38" stroke="#7dd3fc" stroke-width="1.5" />
+
+  <!-- Selected text bar + caret -->
+  <rect x="42" y="46" width="38" height="8" rx="4" fill="#ffffff" />
+  <rect x="84" y="43" width="3.5" height="14" rx="1.75" fill="#e0f2fe" />
+
+  <!-- Additional Live Text bars -->
+  <rect x="42" y="67" width="44" height="8" rx="4" fill="#ffffff" />
+  <rect x="42" y="83" width="28" height="8" rx="4" fill="#5eead4" />
+</svg>

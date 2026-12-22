@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-firefox/
+release/
+tests/
+deno.lock
+.DS_Store
+Thumbs.db
+*.log

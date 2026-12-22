@@ -1,0 +1,31 @@
+{
+  "name": "snapcopy",
+  "version": "1.0.2",
+  "description": "Open-source Manifest V3 Chromium extension that restores text selection, copying, pasting, and right-clicking on restricted websites.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "build": "node esbuild.config.mjs",
+    "build:firefox": "node esbuild.config.mjs --target=firefox",
+    "build:all": "npm run build && npm run build:firefox",
+    "watch": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/run-e2e.mjs",
+    "package": "node scripts/package.mjs",
+    "package:firefox": "node scripts/package.mjs --target=firefox",
+    "package:all": "node scripts/package.mjs --target=all"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.14",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "playwright-core": "^1.51.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}

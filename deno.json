@@ -1,0 +1,16 @@
+{
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "icons": "deno run -A scripts/generate-icons.mjs",
+    "build": "deno run -A esbuild.config.mjs",
+    "build:firefox": "deno run -A esbuild.config.mjs --target=firefox",
+    "build:all": "deno task build && deno task build:firefox",
+    "watch": "deno run -A esbuild.config.mjs --watch",
+    "check": "deno run -A node_modules/typescript/bin/tsc --noEmit",
+    "test": "deno run -A node_modules/vitest/vitest.mjs run",
+    "test:e2e": "deno run -A tests/e2e/run-e2e.mjs",
+    "package": "deno run -A scripts/package.mjs",
+    "package:firefox": "deno run -A scripts/package.mjs --target=firefox",
+    "package:all": "deno run -A scripts/package.mjs --target=all"
+  }
+}

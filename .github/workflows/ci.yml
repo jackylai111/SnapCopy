@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Install dependencies
+        run: deno install --allow-scripts=npm:esbuild
+
+      - name: Typecheck
+        run: deno task check
+
+      - name: Build (Chromium + Firefox)
+        run: deno task build:all
+
+      - name: Package release artifacts (Chromium + Firefox)
+        run: deno task package:all
